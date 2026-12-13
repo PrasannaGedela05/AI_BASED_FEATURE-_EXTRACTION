@@ -1,0 +1,22 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Machine Learning Models
+*.h5
+*.pkl
+*.pb
+
+# Datasets and Images
+hack/dataset/
+*.jpeg
+*.jpg
+*.png
